@@ -1,0 +1,43 @@
+{
+ "criteria": {
+  "giris": {
+   "trigger": "minecraft:tick"
+  }
+ },
+ "rewards": {
+  "recipes": [
+   "dogukaradeniz:misir_ekmegi",
+   "dogukaradeniz:hamsili_pilav",
+   "dogukaradeniz:muhlama",
+   "dogukaradeniz:laz_boregi",
+   "dogukaradeniz:akcaabat_kofte",
+   "dogukaradeniz:karalahana_corbasi",
+   "dogukaradeniz:cay_bardagi",
+   "dogukaradeniz:rize_cayi",
+   "dogukaradeniz:kemence",
+   "dogukaradeniz:tulum",
+   "dogukaradeniz:zurna",
+   "dogukaradeniz:davul",
+   "dogukaradeniz:kaval",
+   "dogukaradeniz:kama",
+   "dogukaradeniz:kasket",
+   "dogukaradeniz:horon_yelegi",
+   "dogukaradeniz:salvar",
+   "dogukaradeniz:carik",
+   "dogukaradeniz:hemsin_basortusu",
+   "dogukaradeniz:hemsin_entarisi",
+   "dogukaradeniz:semaver",
+   "dogukaradeniz:cay_calisi",
+   "dogukaradeniz:findik_calisi",
+   "dogukaradeniz:hamsi_tava_smelting",
+   "dogukaradeniz:kavrulmus_findik_smelting",
+   "dogukaradeniz:kuru_cay_smelting",
+   "dogukaradeniz:hamsi_tava_smoking",
+   "dogukaradeniz:kavrulmus_findik_smoking",
+   "dogukaradeniz:kuru_cay_smoking",
+   "dogukaradeniz:hamsi_tava_campfire_cooking",
+   "dogukaradeniz:kavrulmus_findik_campfire_cooking",
+   "dogukaradeniz:kuru_cay_campfire_cooking"
+  ]
+ }
+}

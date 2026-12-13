@@ -1,0 +1,6 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#minecraft:is_taiga",
+ "features": "dogukaradeniz:findik_calisi_patch",
+ "step": "vegetal_decoration"
+}

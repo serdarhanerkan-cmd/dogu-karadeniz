@@ -1,0 +1,62 @@
+{
+ "kemence_1": {
+  "sounds": [
+   "dogukaradeniz:kemence_1"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.kemence"
+ },
+ "kemence_2": {
+  "sounds": [
+   "dogukaradeniz:kemence_2"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.kemence"
+ },
+ "tulum_1": {
+  "sounds": [
+   "dogukaradeniz:tulum_1"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.tulum"
+ },
+ "tulum_2": {
+  "sounds": [
+   "dogukaradeniz:tulum_2"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.tulum"
+ },
+ "zurna_1": {
+  "sounds": [
+   "dogukaradeniz:zurna_1"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.zurna"
+ },
+ "zurna_2": {
+  "sounds": [
+   "dogukaradeniz:zurna_2"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.zurna"
+ },
+ "davul_1": {
+  "sounds": [
+   "dogukaradeniz:davul_1"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.davul"
+ },
+ "davul_2": {
+  "sounds": [
+   "dogukaradeniz:davul_2"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.davul"
+ },
+ "kaval_1": {
+  "sounds": [
+   "dogukaradeniz:kaval_1"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.kaval"
+ },
+ "kaval_2": {
+  "sounds": [
+   "dogukaradeniz:kaval_2"
+  ],
+  "subtitle": "subtitles.dogukaradeniz.kaval"
+ }
+}

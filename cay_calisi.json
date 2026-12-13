@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "dogukaradeniz:taze_cay_yapragi"
+  },
+  {
+   "item": "dogukaradeniz:taze_cay_yapragi"
+  },
+  {
+   "item": "dogukaradeniz:taze_cay_yapragi"
+  },
+  {
+   "item": "minecraft:bone_meal"
+  }
+ ],
+ "result": {
+  "item": "dogukaradeniz:cay_calisi",
+  "count": 1
+ }
+}

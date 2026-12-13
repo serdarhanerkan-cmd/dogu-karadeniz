@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "G G",
+  " G ",
+  "CCC"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:glass_pane"
+  },
+  "C": {
+   "item": "minecraft:clay_ball"
+  }
+ },
+ "result": {
+  "item": "dogukaradeniz:cay_bardagi",
+  "count": 2
+ }
+}
